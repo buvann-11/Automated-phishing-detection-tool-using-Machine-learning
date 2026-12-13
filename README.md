@@ -2,12 +2,10 @@
 
 A Flask web app that checks whether a URL is likely to be **phishing**. It combines an ensemble of machine-learning models trained on the [PhiUSIIL Phishing URL dataset](https://archive.ics.uci.edu/dataset/967/phiusiil+phishing+url+dataset) with rule-based risk checks. It can also email the user the verdict.
 
-## Where the code is
-
-The project lives in:
+## Project structure
 
 ```
-Downloads/Phishing_Detection1 (2)/Phishing_Detection1/Phishing_Detection/phish_detector/
+./
 ├── .env.example                  # SMTP settings template (copy to .env)
 ├── requirements.txt
 ├── phiusiil+phishing+url+dataset/
@@ -42,7 +40,6 @@ Downloads/Phishing_Detection1 (2)/Phishing_Detection1/Phishing_Detection/phish_d
 ## Getting started
 
 ```bash
-cd "Downloads/Phishing_Detection1 (2)/Phishing_Detection1/Phishing_Detection/phish_detector"
 python -m venv .venv
 # Windows: .venv\Scripts\activate    macOS/Linux: source .venv/bin/activate
 pip install -r requirements.txt
@@ -66,10 +63,6 @@ python models_src/predict.py
 ### Email alerts (optional)
 
 Copy `.env.example` to `.env` and fill in your SMTP details. For Gmail, use an [App Password](https://myaccount.google.com/apppasswords). **Never commit `.env`.** It is listed in `.gitignore`. Without SMTP settings, the app still works and prints the alert to the console instead.
-
-## Other folders in this repository
-
-`Desktop/SpyDev/e-commerce` and `Desktop/donation-tracker` contain separate React/Vite front-end projects that were uploaded alongside this tool. They are unrelated to phishing detection.
 
 ## Tech stack
 
